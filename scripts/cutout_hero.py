@@ -6,6 +6,8 @@ import numpy as np
 from PIL import Image
 from scipy import ndimage
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parents[1]
 SRC = ROOT / "public" / "assets" / "hero-person.jpg"
 DST = ROOT / "public" / "assets" / "hero-person-visor.webp"
